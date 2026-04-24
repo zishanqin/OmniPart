@@ -1,4 +1,5 @@
---extra-index-url https://download.pytorch.org/whl/cu121
+# --extra-index-url https://download.pytorch.org/whl/cu121
+# moduel load cuda/12.4.0
 
 torch==2.4.0
 torchvision==0.19.0
@@ -18,16 +19,17 @@ pymeshfix==0.17.0
 igraph==0.11.8
 git+https://github.com/EasternJournalist/utils3d.git@9a4eb15e4021b67b12c460c7057d642626897ec8
 xformers==0.0.27.post2
-spconv-cu120==2.3.6
+spconv-cu126 # spconv-cu120==2.3.6
 transformers==4.50.3
 pydantic==2.10.6
 diffusers==0.32.0
 lightning==2.2
 mesh2sdf
 loguru
-tetgen==0.6.3
-pymeshfix
-igraph
+tetgen==0.6.7
+# pymeshfix
+# igraph
+
 omegaconf
 pycocotools
 kornia
@@ -35,10 +37,25 @@ timm
 h5py
 boto3
 git+https://github.com/facebookresearch/segment-anything.git
-git+https://github.com/facebookresearch/detectron2.git
---find-links https://data.pyg.org/whl/torch-2.4.0+cu121.html
-torch-scatter
 
-https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.0.post2/flash_attn-2.7.0.post2+cu12torch2.4cxx11abiFALSE-cp310-cp310-linux_x86_64.whl
-https://huggingface.co/spaces/JeffreyXiang/TRELLIS/resolve/main/wheels/diff_gaussian_rasterization-0.0.0-cp310-cp310-linux_x86_64.whl?download=true
-https://huggingface.co/spaces/JeffreyXiang/TRELLIS/resolve/main/wheels/nvdiffrast-0.3.3-cp310-cp310-linux_x86_64.whl?download=true
+# Not used
+# git+https://github.com/facebookresearch/detectron2.git 
+# --find-links https://data.pyg.org/whl/torch-2.4.0+cu121.html
+# torch-scatter # --no-build-isolation
+# https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.0.post2/flash_attn-2.7.0.post2+cu12torch2.4cxx11abiFALSE-cp310-cp310-linux_x86_64.whl
+# https://huggingface.co/spaces/JeffreyXiang/TRELLIS/resolve/main/wheels/diff_gaussian_rasterization-0.0.0-cp310-cp310-linux_x86_64.whl?download=true
+# https://huggingface.co/spaces/JeffreyXiang/TRELLIS/resolve/main/wheels/nvdiffrast-0.3.3-cp310-cp310-linux_x86_64.whl?download=true
+
+psutil
+gradio
+# pip install --no-build-isolation git+https://github.com/facebookresearch/detectron2.git
+# pip install torch-cluster -f https://data.pyg.org/whl/torch-2.4.0+cu121.html
+# pip install --no-build-isolation flash-attn
+# mkdir -p /tmp/extensions
+# git clone https://github.com/autonomousvision/mip-splatting.git /tmp/extensions/mip-splatting
+# pip install /tmp/extensions/mip-splatting/submodules/diff-gaussian-rasterization/
+# mkdir -p /tmp/extensions
+# git clone https://github.com/NVlabs/nvdiffrast.git /tmp/extensions/nvdiffrast
+# pip install /tmp/extensions/nvdiffrast
+
+

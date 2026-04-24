@@ -48,7 +48,7 @@ python app.py
 If running OmniPart with command lines, you need to obtain the segmentation mask of the input image first. The mask is saved as a .exr file with the shape [h, w, 3], where the last dimension contains the 2D part_id replicated across all three channels.
 
 ```bash
-python -m scripts.inference_omnipart --image_input {IMAGE_PATH} --mask_input {MASK_PATH}
+python -m scripts.inference_omnipart --image_input /scratch3/qin017/codebase/2025/OmniPart/assets/example_data/astronaut.png --mask_input {MASK_PATH}
 ```
 
 The required model weights will be automatically downloaded:
